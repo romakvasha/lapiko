@@ -1,4 +1,4 @@
-// Збирає готовий сайт у docs/ (звідти його бере GitHub Pages): node build.mjs
+// Збирає готовий сайт у docs/ (звідти його беруть Vercel і GitHub Pages): node build.mjs
 // Картинки, шрифти й пісеньки лежать одразу в docs/assets, збірка їх не чіпає.
 import { createHash } from 'node:crypto';
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';

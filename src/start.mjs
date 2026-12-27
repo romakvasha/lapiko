@@ -18,7 +18,7 @@ export const start = (v, missing = false) => `<!doctype html>
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Лапіко · Lapiko</title>
   <meta name="theme-color" content="#fff9ee">
-  ${missing ? `<base href="${new URL(SITE).pathname}">
+  ${missing ? `<base href="${SITE}">
   <meta name="robots" content="noindex">` : `<script>${choose}</script>
   <meta name="description" content="Безкоштовна гра, що вчить дітей рахувати. Darmowa gra, która uczy dzieci liczyć.">
   <link rel="canonical" href="${SITE}">

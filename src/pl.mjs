@@ -77,7 +77,7 @@ export default {
 
   privacy: 'Prywatność',
   privacyText: [
-    'Ta strona nie ma liczników, formularzy ani plików cookie. Działa na GitHub Pages, a GitHub ze względów bezpieczeństwa zapisuje adresy IP odwiedzających.',
+    'Ta strona nie ma liczników, formularzy ani plików cookie. Adresy IP odwiedzających widzi hosting, na którym jest umieszczona: Vercel lub GitHub Pages.',
     'Imię gracza i postępy dziecka gra zapisuje tylko w twojej przeglądarce i nigdzie ich nie wysyła.',
   ],
   close: 'Zamknij',

@@ -1,7 +1,7 @@
 // Адреси. Після зміни: node build.mjs, потім node check.mjs
 
-/** Де живе цей сайт. З цієї адреси Facebook бере картинку-візитку. */
-export const SITE = 'https://romakvasha.github.io/lapiko/';
+/** Адреса сайту для реклами (Vercel). З неї Facebook бере картинку-візитку. Запасна копія на GitHub Pages теж вказує сюди. */
+export const SITE = 'https://lapiko-gra.vercel.app/';
 
 /** Куди веде «Грати». Українська сторінка додає ?app=uk, щоб гра відкрилася українською. */
 export const GAME = 'https://lapiko.vercel.app/';
