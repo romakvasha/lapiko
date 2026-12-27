@@ -18,10 +18,13 @@ const mark = (content) => createHash('sha256').update(content).digest('hex').sli
 export function files() {
   const css = text('src/site.css');
   const js = text('src/site.js');
+  const asset = (name) => mark(read(`docs/assets/${name}`));
   const v = {
     css: mark(css),
     js: mark(js),
-    share: { uk: mark(read('docs/assets/share-uk.jpg')), pl: mark(read('docs/assets/share-pl.jpg')) },
+    share: { uk: asset('share-uk.jpg'), pl: asset('share-pl.jpg') },
+    clip: { uk: asset('song-uk.mp4'), pl: asset('song-pl.mp4') },
+    song: { uk: asset(uk.songFull), pl: asset(pl.songFull) },
   };
   return {
     'docs/uk/index.html': page(uk, v),

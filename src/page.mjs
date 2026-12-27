@@ -147,10 +147,10 @@ const dialog = (id, title, t, body) => `<dialog class="popup ${id}" id="${id}" a
   </div>
 </dialog>`;
 
-const songDialog = (t) => dialog('song', t.songTitle, t, `<p>${t.songClip}</p>
-    <video controls playsinline preload="none" poster="../assets/song-poster.webp" src="../assets/song-${t.lang}.mp4" width="1280" height="720" aria-label="${t.songClip}"></video>
+const songDialog = (t, v) => dialog('song', t.songTitle, t, `<p>${t.songClip}</p>
+    <video controls playsinline preload="none" poster="../assets/song-poster.webp" src="../assets/song-${t.lang}.mp4?v=${v.clip[t.lang]}" width="1280" height="720" aria-label="${t.songClip}"></video>
     <p class="whole" id="whole">${t.songWhole}</p>
-    <audio controls preload="none" src="../assets/${t.songFull}" aria-labelledby="whole"></audio>`);
+    <audio controls preload="none" src="../assets/${t.songFull}?v=${v.song[t.lang]}" aria-labelledby="whole"></audio>`);
 
 const photoDialog = (t) => dialog('photo', t.tasks[0][1], t, `${each(t.tasks, ([id, title, , alt], i) => `<picture data-slide="${i}" data-title="${esc(title)}"${i ? ' hidden' : ''}><source media="(orientation: portrait)" srcset="../assets/screen-${id}-tall.webp" width="780" height="1280"><img src="../assets/screen-${id}-wide.webp" width="1600" height="900" loading="lazy" alt="${esc(alt)}"></picture>`)}
     <div class="pager"><button class="round" type="button" data-move="-1" aria-label="${t.prev}">${icon('left')}</button><span aria-live="polite">1 / ${t.tasks.length}</span><button class="round" type="button" data-move="1" aria-label="${t.next}">${icon('right')}</button></div>`);
@@ -173,7 +173,7 @@ ${header(t)}
   <span>${icon('heart', 16, 2, '#f98362')}${t.name}</span>
   <button type="button" data-open="privacy">${t.privacy}</button>
 </footer>
-${songDialog(t)}
+${songDialog(t, v)}
 ${photoDialog(t)}
 ${dialog('privacy', t.privacy, t, t.privacyText.map((p) => `<p>${p}</p>`).join('\n    '))}
 </body>
