@@ -6,8 +6,8 @@ export default {
   gameQuery: '',
   songFull: 'song-pl.mp3',
 
-  title: 'Lapiko: darmowa gra matematyczna dla dzieci 5–6 lat',
-  description: 'Dziecko uczy się liczyć do 100, porównywać liczby i dodawać razem z pieskiem Kubikiem. Wszystko jest nagrane po polsku. Bez reklam, rejestracji i zakupów.',
+  title: 'Lapiko: darmowa gra, która uczy dzieci liczyć',
+  description: 'Dziecko uczy się liczyć do 100, porównywać liczby i dodawać razem z pieskiem Kubikiem. Wszystko jest nagrane po polsku, więc nie trzeba umieć czytać. Bez reklam, rejestracji i zakupów.',
   shareAlt: 'Piesek Kubik z klockami 1, 2, 3 i zadanie z gry Lapiko',
 
   skip: 'Do treści',
@@ -15,9 +15,9 @@ export default {
   langLabel: 'Język strony',
   nav: [['#parents', 'Dla rodziców'], ['#learn', 'Zadania'], ['#phone', 'Na telefon'], ['#about', 'Opinia']],
 
-  age: 'Dla dzieci w wieku 5–6 lat',
-  h1: ['Liczymy do 100', 'z Kubikiem!'],
-  intro: 'W grze Lapiko dziecko uczy się liczyć, porównywać liczby i dodawać. Piesek Kubik wszystko mówi na głos, więc nie trzeba umieć czytać.',
+  badge: 'Gra edukacyjna dla dzieci',
+  h1: ['Uczymy się liczyć', 'z Kubikiem!'],
+  intro: 'W grze Lapiko dziecko liczy, porównuje liczby i dodaje. Piesek Kubik wszystko mówi na głos, więc nie trzeba umieć czytać.',
   heroAlt: 'Piesek Kubik macha łapką, przed nim klocki 1, 2, 3',
   play: 'Graj za darmo',
   watch: 'Piosenka z gry',
@@ -39,7 +39,7 @@ export default {
   ],
 
   learnTitle: 'Czego nauczy się dziecko?',
-  learnNote: '14 minigier w 7 światach. Każde zadanie można wykonać we własnym tempie.',
+  learnNote: '14 minigier w 7 światach: od pierwszych liczb do stu. Każde dziecko idzie własnym tempem.',
   tasks: [
     ['ducks', 'Liczenie przedmiotów', 'Dotknij każdej kaczuszki i sprawdź, ile ich jest.', 'Pięć ponumerowanych kaczuszek i klocki z odpowiedziami 4, 5, 7'],
     ['compare', 'Porównywanie', 'Kto ma więcej marchewek: sowa czy jeżyk?', 'Sowa ma jedną marchewkę, a jeżyk cztery'],

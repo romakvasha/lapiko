@@ -61,7 +61,7 @@ const header = (t) => `<header class="top"><div class="wrap header">
 const hero = (t) => `<section class="cover" aria-labelledby="title">
     <div class="hero wrap">
     <div class="lead">
-      <p class="age">${icon('paw', 18, 1.7, 'currentColor')}${t.age}</p>
+      <p class="badge">${icon('paw', 18, 1.7, 'currentColor')}${t.badge}</p>
       <h1 id="title">${t.h1[0]}<br><span>${t.h1[1]}${underline}</span></h1>
       <p class="intro">${t.intro}</p>
     </div>

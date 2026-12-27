@@ -20,10 +20,10 @@ export const start = (v, missing = false) => `<!doctype html>
   <meta name="theme-color" content="#fff9ee">
   ${missing ? `<base href="${new URL(SITE).pathname}">
   <meta name="robots" content="noindex">` : `<script>${choose}</script>
-  <meta name="description" content="Безкоштовна гра з математики для дітей 5–6 років. Darmowa gra matematyczna dla dzieci 5–6 lat.">
+  <meta name="description" content="Безкоштовна гра, що вчить дітей рахувати. Darmowa gra, która uczy dzieci liczyć.">
   <link rel="canonical" href="${SITE}">
   ${alternates()}
-  ${shareTags({ url: SITE, title: 'Лапіко · Lapiko', description: 'Безкоштовна гра з математики для дітей 5–6 років. Darmowa gra matematyczna dla dzieci 5–6 lat.', image: `${SITE}assets/share-uk.jpg?v=${v.share.uk}`, alt: 'Песик Кубик із кубиками 1, 2, 3', locale: 'uk_UA', other: 'pl_PL', name: 'Лапіко' })}`}
+  ${shareTags({ url: SITE, title: 'Лапіко · Lapiko', description: 'Безкоштовна гра, що вчить дітей рахувати. Darmowa gra, która uczy dzieci liczyć.', image: `${SITE}assets/share-uk.jpg?v=${v.share.uk}`, alt: 'Песик Кубик із кубиками 1, 2, 3', locale: 'uk_UA', other: 'pl_PL', name: 'Лапіко' })}`}
   <link rel="icon" href="assets/favicon-uk.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/apple-uk.png">
   <link rel="stylesheet" href="assets/site.css?v=${v.css}">

@@ -35,7 +35,7 @@ h1,h2,h3{line-height:1.09;font-weight:900;text-wrap:balance}
 .brand{width:clamp(182px,17vw,224px);flex:none;filter:drop-shadow(0 4px 3px #93572820);transition:transform .2s}
 .brand img{width:100%;height:auto}
 .brand:hover{transform:rotate(-2deg)}
-.header nav,.lang,.age,.actions,.primary,.watch,.safe,.safe li,.learn h2,.minor,.pager,.tabs,footer,footer span{display:flex;align-items:center}
+.header nav,.lang,.badge,.actions,.primary,.watch,.safe,.safe li,.learn h2,.minor,.pager,.tabs,footer,footer span{display:flex;align-items:center}
 .header nav{gap:clamp(22px,3vw,48px);margin-right:4%}
 .header nav a{display:flex;align-items:center;font-size:1.0625rem;font-weight:800;min-height:44px;white-space:nowrap;transition:color .15s}
 .header nav a:hover,footer button:hover{color:#c2410c}
@@ -51,9 +51,9 @@ h1,h2,h3{line-height:1.09;font-weight:900;text-wrap:balance}
 .lead,.decide{grid-column:1;position:relative;z-index:1}
 .lead{align-self:end}
 .decide{align-self:start;margin-top:30px}
-.age{width:fit-content;gap:8px;line-height:1;padding:9px 16px 9px 14px;background:#ffe8b7;color:#87440f;font-weight:900;border-radius:22px;font-size:1rem}
-.age svg{color:#ef841c;transform:rotate(-12deg)}
-h1{font-size:clamp(3.2rem,5vw,4.4rem);letter-spacing:-.045em;line-height:1.04;margin-top:21px;margin-bottom:28px;text-wrap:nowrap}
+.badge{width:fit-content;gap:8px;line-height:1;padding:9px 16px 9px 14px;background:#ffe8b7;color:#87440f;font-weight:900;border-radius:22px;font-size:1rem}
+.badge svg{color:#ef841c;transform:rotate(-12deg)}
+h1{font-size:clamp(3.1rem,4.7vw,4.1rem);letter-spacing:-.045em;line-height:1.04;margin-top:21px;margin-bottom:28px;text-wrap:nowrap}
 h1 span{display:inline-block;color:var(--orange);position:relative}
 h1 span svg{position:absolute;width:100%;height:.24em;left:2px;bottom:-.135em;transform:rotate(-1.3deg);z-index:-1}
 .intro{color:var(--soft);max-width:490px;width:96%;font-size:clamp(1.09rem,1.43vw,1.25rem);letter-spacing:-.008em;text-wrap:pretty}
@@ -175,7 +175,7 @@ footer button{min-height:44px;color:inherit}
   .wrap{width:90%}
   .header nav{gap:24px;margin-right:0}
   .hero{grid-template-columns:52% 48%}
-  h1{font-size:5.3vw}
+  h1{font-size:5vw}
   .actions{gap:18px}
   .primary{font-size:1.2rem;padding:0 25px;min-height:60px;gap:8px}
   .watch{font-size:1rem;gap:8px}
@@ -219,9 +219,9 @@ footer button{min-height:44px;color:inherit}
   .toggle svg:last-child,.toggle[aria-expanded=true] svg:first-child{display:none}
   .toggle[aria-expanded=true] svg:last-child{display:block}
   .hero{display:flex;flex-direction:column;text-align:center;padding:10px 0 60px}
-  .age{margin:auto;min-height:32px;gap:6px;padding:6px 13px;font-size:.94rem}
-  .age svg{width:16px}
-  h1{font-size:clamp(2.05rem,10.6vw,3.8rem);margin:12px 0 16px;letter-spacing:-.043em}
+  .badge{margin:auto;min-height:32px;gap:6px;padding:6px 13px;font-size:.94rem}
+  .badge svg{width:16px}
+  h1{font-size:clamp(1.7rem,10vw,3.6rem);margin:12px 0 16px;letter-spacing:-.043em}
   .intro{font-size:clamp(1rem,4.1vw,1.125rem);width:100%;margin:auto;max-width:440px;line-height:1.37;text-wrap:balance}
   .illustration{width:min(80%,340px,max(170px,(100vh - 416px)*1.34));width:min(80%,340px,max(170px,(100svh - 416px)*1.34));margin:16px auto 0}
   .puppy{width:100%}
