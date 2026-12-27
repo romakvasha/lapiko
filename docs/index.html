@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Лапіко · Lapiko</title>
+  <meta name="theme-color" content="#fff9ee">
+  <script>(function () {
+    var wanted = [new URLSearchParams(location.search).get('lang')].concat(navigator.languages || [navigator.language]);
+    for (var i = 0; i < wanted.length; i++) {
+      var code = String(wanted[i] || '').toLowerCase().slice(0, 2);
+      if (code === 'uk' || code === 'ua') return location.replace('uk/');
+      if (code === 'pl') return location.replace('pl/');
+    }
+  })();</script>
+  <meta name="description" content="Безкоштовна гра з математики для дітей 5–6 років. Darmowa gra matematyczna dla dzieci 5–6 lat.">
+  <link rel="canonical" href="https://romakvasha.github.io/lapiko/">
+  <link rel="alternate" hreflang="uk" href="https://romakvasha.github.io/lapiko/uk/">
+  <link rel="alternate" hreflang="pl" href="https://romakvasha.github.io/lapiko/pl/">
+  <link rel="alternate" hreflang="x-default" href="https://romakvasha.github.io/lapiko/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Лапіко">
+  <meta property="og:url" content="https://romakvasha.github.io/lapiko/">
+  <meta property="og:title" content="Лапіко · Lapiko">
+  <meta property="og:description" content="Безкоштовна гра з математики для дітей 5–6 років. Darmowa gra matematyczna dla dzieci 5–6 lat.">
+  <meta property="og:image" content="https://romakvasha.github.io/lapiko/assets/share-uk.jpg?v=f5431d04">
+  <meta property="og:image:secure_url" content="https://romakvasha.github.io/lapiko/assets/share-uk.jpg?v=f5431d04">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Песик Кубик із кубиками 1, 2, 3">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:locale:alternate" content="pl_PL">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Лапіко · Lapiko">
+  <meta name="twitter:description" content="Безкоштовна гра з математики для дітей 5–6 років. Darmowa gra matematyczna dla dzieci 5–6 lat.">
+  <meta name="twitter:image" content="https://romakvasha.github.io/lapiko/assets/share-uk.jpg?v=f5431d04">
+  <link rel="icon" href="assets/favicon-uk.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-uk.png">
+  <link rel="stylesheet" href="assets/site.css?v=b544d05f">
+</head>
+<body>
+<main class="choose">
+  <img src="assets/kubik-small.webp" width="760" height="563" alt="">
+  <h1>Лапіко · Lapiko</h1>
+  <div>
+    <a class="primary" href="uk/" lang="uk" hreflang="uk">Українською</a>
+    <a class="primary" href="pl/" lang="pl" hreflang="pl">Po polsku</a>
+  </div>
+</main>
+</body>
+</html>

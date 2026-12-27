@@ -1,0 +1,84 @@
+// Усі польські тексти сайту. Після зміни: node build.mjs
+export default {
+  lang: 'pl',
+  locale: 'pl_PL',
+  name: 'Lapiko',
+  gameQuery: '',
+  songFull: 'song-pl.mp3',
+
+  title: 'Lapiko: darmowa gra matematyczna dla dzieci 5–6 lat',
+  description: 'Dziecko uczy się liczyć do 100, porównywać liczby i dodawać razem z pieskiem Kubikiem. Wszystko jest nagrane po polsku. Bez reklam, rejestracji i zakupów.',
+  shareAlt: 'Piesek Kubik z klockami 1, 2, 3 i zadanie z gry Lapiko',
+
+  skip: 'Do treści',
+  menu: 'Menu',
+  langLabel: 'Język strony',
+  nav: [['#parents', 'Dla rodziców'], ['#learn', 'Zadania'], ['#phone', 'Na telefon'], ['#about', 'Opinia']],
+
+  age: 'Dla dzieci w wieku 5–6 lat',
+  h1: ['Liczymy do 100', 'z Kubikiem!'],
+  intro: 'W grze Lapiko dziecko uczy się liczyć, porównywać liczby i dodawać. Piesek Kubik wszystko mówi na głos, więc nie trzeba umieć czytać.',
+  heroAlt: 'Piesek Kubik macha łapką, przed nim klocki 1, 2, 3',
+  play: 'Graj za darmo',
+  watch: 'Piosenka z gry',
+  safe: ['Bez reklam', 'Bez rejestracji', 'Bez zakupów'],
+
+  inApp: {
+    ios: 'Strona otworzyła się wewnątrz aplikacji. Aby gra pamiętała postępy dziecka, otwórz stronę w Safari: stuknij ⋯ i wybierz otwarcie w przeglądarce.',
+    android: 'Strona otworzyła się wewnątrz aplikacji. Aby gra pamiętała postępy dziecka, otwórz stronę w Chrome: stuknij ⋮ i wybierz otwarcie w przeglądarce.',
+    copy: 'Skopiuj link',
+    copied: 'Skopiowano',
+  },
+
+  parentsTitle: 'Co ważne dla rodziców',
+  facts: [
+    ['voice', 'Nie trzeba czytać', 'Każde zadanie jest nagrane po polsku lub po ukraińsku. Dziecko słucha i dotyka ekranu.'],
+    ['devices', 'Nic nie trzeba instalować', 'Gra otwiera się od razu w przeglądarce telefonu, tabletu lub komputera.'],
+    ['calm', 'Bez zegara i kar', 'Błąd niczego nie odbiera. Kubik podpowie, a gdy jest trudno, pokaże rozwiązanie.'],
+    ['clock', 'Czas zabawy wybierasz ty', '10, 15 lub 20 minut. Potem Kubik żegna się do następnego razu.'],
+  ],
+
+  learnTitle: 'Czego nauczy się dziecko?',
+  learnNote: '14 minigier w 7 światach. Każde zadanie można wykonać we własnym tempie.',
+  tasks: [
+    ['ducks', 'Liczenie przedmiotów', 'Dotknij każdej kaczuszki i sprawdź, ile ich jest.', 'Pięć ponumerowanych kaczuszek i klocki z odpowiedziami 4, 5, 7'],
+    ['compare', 'Porównywanie', 'Kto ma więcej marchewek: sowa czy jeżyk?', 'Sowa ma jedną marchewkę, a jeżyk cztery'],
+    ['sum', 'Dodawanie', 'Dwie rybki i jeszcze cztery. Ile jest razem?', 'Działanie 2 + 4 z rybkami w dwóch koszykach i odpowiedzi 5, 6, 7'],
+    ['train', 'Liczenie do 100', 'Znajdź liczbę, której brakuje na wagoniku.', 'Pociąg z liczbami od 30 do 70, pusty wagonik i odpowiedzi 20, 80, 90'],
+  ],
+  zoom: 'Powiększ zdjęcie',
+  prev: 'Poprzednie zdjęcie',
+  next: 'Następne zdjęcie',
+
+  phoneTitle: 'Lapiko na telefonie',
+  phoneNote: 'Dodaj grę do ekranu głównego, a będzie się otwierać jak aplikacja.',
+  open: 'Otwórz grę',
+  iphone: [
+    'w Safari.',
+    'Stuknij „Udostępnij” (przycisk może być w menu ⋯) i wybierz „Do ekranu głównego”.',
+    'Zostaw włączone „Otwórz jako aplikację www” i stuknij „Dodaj”.',
+  ],
+  iphoneNote: 'Potem zaczynaj grę z ikony. W Safari postępy dziecka mogą zniknąć po 7 dniach bez gry, a przy grze z ikony zostają.',
+  android: [
+    'w Chrome.',
+    'Stuknij ⋮ i wybierz „Zainstaluj i utwórz skrót” albo „Dodaj do ekranu głównego”.',
+    'Stuknij „Zainstaluj” i potwierdź.',
+  ],
+  androidNote: 'Postępy dziecka są zapisane tylko na tym urządzeniu.',
+
+  aboutTitle: 'Grę zrobił tata dla swojego dziecka',
+  aboutText: 'Teraz każdy może w nią grać za darmo. Napisz na stronie gry na Facebooku, co spodobało się twojemu dziecku i co było trudne.',
+  aboutTextNoLink: 'Teraz każdy może w nią grać za darmo.',
+  review: 'Napisz opinię',
+
+  songTitle: 'Kubik liczy do dziesięciu',
+  songClip: 'Fragment piosenki, 18 sekund',
+  songWhole: 'Cała piosenka, 2 minuty 30 sekund',
+
+  privacy: 'Prywatność',
+  privacyText: [
+    'Ta strona nie ma liczników, formularzy ani plików cookie. Działa na GitHub Pages, a GitHub ze względów bezpieczeństwa zapisuje adresy IP odwiedzających.',
+    'Imię gracza i postępy dziecka gra zapisuje tylko w twojej przeglądarce i nigdzie ich nie wysyła.',
+  ],
+  close: 'Zamknij',
+};
