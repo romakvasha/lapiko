@@ -78,7 +78,9 @@ export default {
   privacy: 'Prywatność',
   privacyText: [
     'Ta strona nie ma liczników, formularzy ani plików cookie. Adresy IP odwiedzających widzi hosting, na którym jest umieszczona: Vercel lub GitHub Pages.',
-    'Imię gracza i postępy dziecka gra zapisuje tylko w twojej przeglądarce i nigdzie ich nie wysyła.',
+    'Imię gracza, odpowiedzi i cyfry napisane przez dziecko gra zapisuje tylko w twojej przeglądarce i nigdzie ich nie wysyła.',
+    'Aby wiedzieć, ile osób gra, gra wysyła do serwisu Umami statystykę bez imion: kiedy ją otwarto i zamknięto, które poziomy zaczęto i ukończono, w jakim języku toczy się gra i z jakiej strony ktoś przyszedł. Umami nie używa plików cookie, widzi przybliżone miejsce (kraj, miasto), typ urządzenia i przeglądarkę, a adresu IP nie zapisuje w statystyce.',
+    'Statystykę można wyłączyć w grze: Strefa rodzica, sekcja „Ustawienia”.',
   ],
   close: 'Zamknij',
 };
